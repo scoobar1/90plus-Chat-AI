@@ -1,0 +1,128 @@
+Recreate this exact mobile app screen layout for a football AI assistant 
+app called "90Plus Captain AI". iPhone 14 Pro dimensions (390×844pt). 
+Native mobile application. RTL Arabic language throughout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BACKGROUND
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Deep dark background with a rich purple-to-black radial gradient
+- Center of screen has a subtle deep purple glow bleeding upward
+- Overall feel: dark, moody, premium
+- Background color: #0D0A14 base with radial glow rgba(88,28,135,0.4) 
+  centered at top-middle
+- Very subtle dark grain/noise texture over everything
+- No sharp edges — all gradients are soft and diffused
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOP STATUS BAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Standard iOS status bar: time "9:41" left, signal + wifi + battery right
+- All icons white, thin weight
+- No navigation bar — screen starts directly with content
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HERO GREETING SECTION (top center, large)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Vertically centered in the top 40% of the screen
+- Line 1: "أهلاً يا محمود!" — 28pt, bold, white, center-aligned
+- Line 2: "كيف أقدر أساعدك؟" — 28pt, bold, white, center-aligned
+- Line 3 below: "الكابتن جاهز لمساعدتك" — 13pt, muted purple-white 
+  rgba(255,255,255,0.45), center-aligned
+- Generous spacing below the status bar — about 80pt padding top
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK ACTION CHIPS (pill buttons, below greeting)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- 5 pill-shaped chips arranged in a wrap/flow layout:
+  Row 1: two chips side by side — centered
+  Row 2: two chips side by side — centered  
+  Row 3: one chip — centered alone
+- Each chip:
+  → Background: rgba(255,255,255,0.07)
+  → Border: 0.5px solid rgba(255,255,255,0.15)
+  → Border-radius: 999px (full pill)
+  → Padding: 8px 14px
+  → Height: ~34pt
+  → Small icon on the LEFT of text (16pt, outlined style, white muted)
+  → Text: 12pt, white, opacity 0.85
+- The 5 chips content (with matching icons):
+  → ⚽ معلومات كرة القدم
+  → 🌙 إحصائيات الدوريات
+  → ✏️ خطة تمرين
+  → 📅 نظام غذائي
+  → 🎵 نصائح الاستشفاء
+- Chips are NOT tightly packed — small gap (8px) between each
+- This whole section has ~24pt margin top from the greeting text
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+POPULAR TOPICS SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Section starts about 40pt below the chips
+- Header row (full width):
+  → Left: "مواضيع رائجة" — 15pt, bold, white
+  → Right: "عرض الكل" — 13pt, muted purple rgba(167,139,250,0.7)
+- Below header: 2 cards side by side, equal width, small gap (12px)
+- Each card:
+  → Background: rgba(255,255,255,0.05)
+  → Border: 0.5px solid rgba(255,255,255,0.10)
+  → Border-radius: 16px
+  → Padding: 16px
+  → Height: ~130pt
+  → Top-left: small square icon container (36×36pt):
+      • Background: rgba(255,255,255,0.08)
+      • Border-radius: 10px
+      • Icon inside: outlined white icon, 18pt
+  → Bottom of card: text label, 13pt white, opacity 0.85, RTL
+  → Text wraps to 2 lines if needed
+- Card 1: edit/pencil icon → "أفضل تمارين لتحسين السرعة"
+- Card 2: image/photo icon → "نظام غذائي متكامل للاعبين"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BOTTOM INPUT BAR (fixed to bottom)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Floating above bottom safe area, full width with 16px horizontal margin
+- Input field:
+  → Background: rgba(255,255,255,0.08)
+  → Border: 0.5px solid rgba(255,255,255,0.12)
+  → Border-radius: 999px (full pill shape)
+  → Height: 52pt
+  → Placeholder text RIGHT-aligned: "اسأل الكابتن..." — 14pt, 
+    rgba(255,255,255,0.35)
+  → Input text direction: RTL
+- On the RIGHT side of the input (inside the pill, flush right):
+  → Circular button: 40×40pt
+  → Background: linear-gradient(135deg, #10B981, #059669) — emerald green
+  → Icon inside: sound wave / voice bars icon, white, 18pt
+  → Button has soft green glow: box-shadow 0 0 16px rgba(16,185,129,0.5)
+- No icons on the left side of input — clean
+- Below input: standard iOS home indicator bar (thin dark line, centered)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SPACING & LAYOUT RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Global horizontal padding: 20px left and right
+- No top navigation bar visible — immersive full screen feel
+- Vertical rhythm is generous — sections breathe with whitespace
+- Bottom input is always visible, never overlapped
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COLORS SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Background base: #0D0A14
+- Purple glow: #581C87 radial, soft
+- Primary text: #FFFFFF
+- Secondary text: rgba(255,255,255,0.45)
+- Chip/card surfaces: rgba(255,255,255,0.05–0.08)
+- Borders: rgba(255,255,255,0.10–0.15)
+- Accent (send button): #10B981 emerald green gradient
+- Muted accent text: rgba(167,139,250,0.7)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OVERALL FEEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Premium dark sports AI assistant
+- Immersive, no hard edges, everything glows softly
+- Generous whitespace makes it feel expensive
+- This is NOT a chat screen — this is the HOME/WELCOME screen 
+  before the user starts typing
+- The mood: walking into a high-tech football stadium at night
